@@ -3,7 +3,7 @@ import {expect, test} from "@playwright/test"
 test("Create a Lead in Leaftaps", async ({page}) => {
 
     //1. Navigate to the URL: http://leaftaps.com/opentaps/control/main
-    page.goto("http://leaftaps.com/opentaps/control/main");
+   await page.goto("http://leaftaps.com/opentaps/control/main");
 
    /*
    2. Enter the username as Demosalesmanager
