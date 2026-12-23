@@ -35,6 +35,10 @@ export default defineConfig({
     headless:false,
     video:'on',
     screenshot:'on',
+    /* launchOptions: {
+      args: ["--start-maximized"],
+    },
+    viewport: null, */    
   },
 
   /* Configure projects for major browsers */
@@ -45,8 +49,8 @@ export default defineConfig({
     },
     {
       name: 'chromium',
-    use: { ...devices['Desktop Chrome'],
-      storageState: 'playwright/.auth/user.json',
+      use: { ...devices['Desktop Chrome'],
+      storageState: 'Playwright/Data/sflogin.json',
      },
      dependencies: ['setup'],
     }, 
@@ -56,10 +60,10 @@ export default defineConfig({
     //   use: { ...devices['Desktop Firefox'] },
     // },
 
-    // {
-    //   name: 'webkit',
-    //   use: { ...devices['Desktop Safari'] },
-    // },
+    /* {
+       name: 'webkit',
+       use: { ...devices['Desktop Safari'] },
+    },*/
 
     /* Test against mobile viewports. */
     // {

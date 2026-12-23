@@ -3,17 +3,17 @@
 // `LOCAL`, `DEVELOPMENT`, `STAGING`, `PRODUCTION`.
 
 enum Environment{
-    LOCAL,
-    DEVELOPMENT,
-    STAGING,
-    PRODUCTION,
+    LOCAL="LOCAL",
+    DEVELOPMENT="DEVELOPMENT",
+    STAGING="STAGING",
+    PRODUCTION="PRODUCTION",
 }
 
 //2. Write a function named `runTests` that accepts an argument of type `Environment`. 
 // The function should print a message indicating the environment against which the tests are running.
 
-function runTests(Environment:any): void{
-    console.log(`Running Test in ${Environment} Environment `)
+function runTests(env: Environment): void{
+    console.log(`Running Test in ${env} environment `)
 }
 
 //console.log(Environment)
