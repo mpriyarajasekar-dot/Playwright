@@ -19,7 +19,7 @@ await page.getByLabel("Password for mpriya.rajasekar@gmail.com").fill("Welcome16
 //await page.locator('#Login').click()
 await page.getByRole("button",{name: "Log In"}).click();
 
-await page.waitForTimeout(80000);
+await page.waitForTimeout(30000);
 
 await page.context().storageState({path:'Data/sflogin.json'})
     
