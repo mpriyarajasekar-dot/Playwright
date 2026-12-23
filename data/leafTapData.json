@@ -1,0 +1,11 @@
+{
+    "CompanyName":"TestCompanyName",
+    "FirstName":"TestFirstName",
+    "LastName":"TestLastName",
+    "Source":"Direct Mail",
+    "MarketingCampaign":"DEMO_MKTG_CAMP",
+    "Industry":6,
+    "PreferredCurrency":"INR - Indian Rupee",
+    "Country":"India",
+    "State_Province":"Delaware"
+}
